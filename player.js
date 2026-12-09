@@ -140,7 +140,7 @@ const pcardKinds = () => [...new Set(loadPCards().map(c => c.id))];   // 可當�
    送信、明信片、「我的」都以這份名單為準。 */
 /* 圖鑑進度（原型存在裝置上）。state：none 未發現／seen 目擊／recorded 已記錄／courier 郵差 */
 const DEX_KEY = "ep-dex";
-/*SP:BEGIN player:THRESH*/const THRESH = {"dog": 3, "cat": 3, "butterfly": 2, "heron": 3, "macaque": 4, "dolphin": Infinity, "bluemagpie": 4, "barbet": 3, "thrush": 3, "frog": 3, "eagle": 4, "bpartridge": 3, "hare": 3, "civet": 3, "mikado": Infinity, "swinhoe": Infinity, "tpartridge": Infinity, "warbler": Infinity, "viper": Infinity, "badger": Infinity, "babbler": 3, "yuhina": 3, "keelback": Infinity, "shrew": 4, "flyingsq": 5, "squirrel": 3, "egret": 3, "reefheron": 4, "nheron": 3, "kingfisher": 3, "robin": 4, "liocichla": 3, "sparrow": 3, "munia": 3, "grassfrog": 3, "firefly": 3, "peacock": 3, "ghostcrab": 4, "rissos": 4, "bottlenose": 4, "gull": 3, "serow": Infinity, "anemonefish": 3, "bulbul": 3, "whiteeye": 3, "swallow": 4, "dove": 3, "drongo": 4, "bbulbul": 3, "wagtail": 3, "plover": 4, "muntjac": 4, "redsq": 3, "bat": 4, "toad": 3, "treefrog": 3, "lizard": 3, "yellow": 2, "mormon": 3, "beetle": 3, "chub": Infinity, "bhgull": 3, "dunlin": 4, "turnstone": 4, "whiskertern": 3, "bowed_fiddler_crab": 3, "greategret": 3, "greyheron": 3, "grebe": 3, "moorhen": 3, "waterhen": 3, "striatedheron": 3, "guenthers_frog": 3, "latouches_frog": 3, "laughingthrush": 3, "yellowtit": 4, "greentit": 3, "chestnuttit": 3, "sibia": 3, "wandering_glider": 3, "scarlet_skimmer": 3, "blackhead_seabream": 3, "taiwan_wild_boar": Infinity };/*SP:END player:THRESH*/   // 海洋生物（v0.51.0，遊戲規則・暫定）  // 認養地在地生物（v0.27.0，遊戲規則・暫定）   // 第三批（v0.21.0，草稿 new_species_batch3_v0.1.md）
+/*SP:BEGIN player:THRESH*/const THRESH = {"dog": 3, "cat": 3, "butterfly": 2, "heron": 3, "macaque": 4, "dolphin": Infinity, "bluemagpie": 4, "barbet": 3, "thrush": 3, "frog": 3, "eagle": 4, "bpartridge": 3, "hare": 3, "civet": 3, "mikado": Infinity, "swinhoe": Infinity, "tpartridge": Infinity, "warbler": Infinity, "viper": Infinity, "badger": Infinity, "babbler": 3, "yuhina": 3, "keelback": Infinity, "shrew": 4, "flyingsq": 5, "squirrel": 3, "egret": 3, "reefheron": 4, "nheron": 3, "kingfisher": 3, "robin": 4, "liocichla": 3, "sparrow": 3, "munia": 3, "grassfrog": 3, "firefly": 3, "peacock": 3, "ghostcrab": 4, "rissos": 4, "bottlenose": 4, "gull": 3, "serow": Infinity, "anemonefish": 3, "bulbul": 3, "whiteeye": 3, "swallow": 4, "dove": 3, "drongo": 4, "bbulbul": 3, "wagtail": 3, "plover": 4, "muntjac": 4, "redsq": 3, "bat": 4, "toad": 3, "treefrog": 3, "lizard": 3, "yellow": 2, "mormon": 3, "beetle": 3, "chub": Infinity, "bhgull": 3, "dunlin": 4, "turnstone": 4, "whiskertern": 3, "bowed_fiddler_crab": 3, "greategret": 3, "greyheron": 3, "grebe": 3, "moorhen": 3, "waterhen": 3, "striatedheron": 3, "guenthers_frog": 3, "latouches_frog": 3, "laughingthrush": 3, "yellowtit": 4, "greentit": 3, "chestnuttit": 3, "sibia": 3, "wandering_glider": 3, "scarlet_skimmer": 3, "blackhead_seabream": 3, "taiwan_wild_boar": Infinity, "barnswallow": 3, "brownshrike": 4, "treepie": 3, "minivet": 3, "flamecrest": 4, "bankor_toad": 3, "hokou_gecko": 3, "common_bluebottle": 3, "paper_kite_butterfly": 3, "fulvetta": 3, "barwing": 4, "cupwing": 4, "sandpiper": 3, "reddove": 3, "meintein_tree_frog": 3, "elegant_skink": 3, "common_mormon": 3, "milky_fiddler_crab": 3, "taiwan_spiny_rat": 3 };/*SP:END player:THRESH*/   // 海洋生物（v0.51.0，遊戲規則・暫定）  // 認養地在地生物（v0.27.0，遊戲規則・暫定）   // 第三批（v0.21.0，草稿 new_species_batch3_v0.1.md）
 /* 觀察限定：只觀察記錄、不能成為郵差（瀕危物種，以及 v0.11.0 加入的稀有、高海拔、要保持距離的生物）。
    觀察記錄成功後，解鎖特別明信片樣式。 */
 /*SP:BEGIN player:OBSERVE_ONLY*/const OBSERVE_ONLY = ["dolphin","mikado","swinhoe","tpartridge","warbler","viper","badger","keelback","serow","chub","taiwan_wild_boar"];/*SP:END player:OBSERVE_ONLY*/
@@ -243,7 +243,26 @@ const MOUNTAIN_SAFE = "高海拔山區：注意天候與裝備、走在步道上
   "wandering_glider": { state: "none", aff: 0, notes: [] },
   "scarlet_skimmer": { state: "none", aff: 0, notes: [] },
   "blackhead_seabream": { state: "none", aff: 0, notes: [] },
-  "taiwan_wild_boar": { state: "none", aff: 0, notes: [] }
+  "taiwan_wild_boar": { state: "none", aff: 0, notes: [] },
+  "barnswallow": { state: "none", aff: 0, notes: [] },
+  "brownshrike": { state: "none", aff: 0, notes: [] },
+  "treepie": { state: "none", aff: 0, notes: [] },
+  "minivet": { state: "none", aff: 0, notes: [] },
+  "flamecrest": { state: "none", aff: 0, notes: [] },
+  "bankor_toad": { state: "none", aff: 0, notes: [] },
+  "hokou_gecko": { state: "none", aff: 0, notes: [] },
+  "common_bluebottle": { state: "none", aff: 0, notes: [] },
+  "paper_kite_butterfly": { state: "none", aff: 0, notes: [] },
+  "fulvetta": { state: "none", aff: 0, notes: [] },
+  "barwing": { state: "none", aff: 0, notes: [] },
+  "cupwing": { state: "none", aff: 0, notes: [] },
+  "sandpiper": { state: "none", aff: 0, notes: [] },
+  "reddove": { state: "none", aff: 0, notes: [] },
+  "meintein_tree_frog": { state: "none", aff: 0, notes: [] },
+  "elegant_skink": { state: "none", aff: 0, notes: [] },
+  "common_mormon": { state: "none", aff: 0, notes: [] },
+  "milky_fiddler_crab": { state: "none", aff: 0, notes: [] },
+  "taiwan_spiny_rat": { state: "none", aff: 0, notes: [] }
 };/*SP:END player:DEX_DEMO*/
 function loadDex() {
   let d = null;
@@ -411,7 +430,7 @@ const EV_ITEMS = {
   cloak: { n: "防雨斗篷", ic: "🌂", p: 5, d: "擋掉「躲雨」的插曲" },
   lamp:  { n: "小夜燈",   ic: "🏮", p: 5, d: "擋掉「夜間」的插曲" }
 };
-/*SP:BEGIN player:EV_GROUP*/const EV_GROUP = {"dog":"mammal","cat":"mammal","butterfly":"insect","macaque":"mammal","heron":"bird","bluemagpie":"bird","barbet":"bird","thrush":"bird","frog":"herp","eagle":"bird","bpartridge":"bird","hare":"mammal","civet":"mammal","babbler":"bird","yuhina":"bird","shrew":"mammal","flyingsq":"mammal","squirrel":"mammal","egret":"bird","reefheron":"bird","nheron":"bird","kingfisher":"bird","robin":"bird","liocichla":"bird","sparrow":"bird","munia":"bird","grassfrog":"herp","firefly":"insect","peacock":"insect","ghostcrab":"mammal","rissos":"sea","anemonefish":"sea","bottlenose":"sea","gull":"bird","serow":"mammal","dolphin":"mammal","mikado":"bird","swinhoe":"bird","tpartridge":"bird","warbler":"bird","viper":"herp","keelback":"herp","badger":"mammal","bulbul":"bird","whiteeye":"bird","swallow":"bird","dove":"bird","drongo":"bird","bbulbul":"bird","wagtail":"bird","plover":"bird","muntjac":"mammal","redsq":"mammal","bat":"mammal","toad":"herp","treefrog":"herp","lizard":"herp","yellow":"insect","mormon":"insect","beetle":"insect","chub":"sea","bhgull":"bird","dunlin":"bird","turnstone":"bird","whiskertern":"bird","bowed_fiddler_crab":"mammal","greategret":"bird","greyheron":"bird","grebe":"bird","moorhen":"bird","waterhen":"bird","striatedheron":"bird","guenthers_frog":"herp","latouches_frog":"herp","laughingthrush":"bird","yellowtit":"bird","greentit":"bird","chestnuttit":"bird","sibia":"bird","wandering_glider":"insect","scarlet_skimmer":"insect","blackhead_seabream":"sea","taiwan_wild_boar":"mammal"};/*SP:END player:EV_GROUP*/   // 由 species_data/species.json 產生（下面標記之間）
+/*SP:BEGIN player:EV_GROUP*/const EV_GROUP = {"dog":"mammal","cat":"mammal","butterfly":"insect","macaque":"mammal","heron":"bird","bluemagpie":"bird","barbet":"bird","thrush":"bird","frog":"herp","eagle":"bird","bpartridge":"bird","hare":"mammal","civet":"mammal","babbler":"bird","yuhina":"bird","shrew":"mammal","flyingsq":"mammal","squirrel":"mammal","egret":"bird","reefheron":"bird","nheron":"bird","kingfisher":"bird","robin":"bird","liocichla":"bird","sparrow":"bird","munia":"bird","grassfrog":"herp","firefly":"insect","peacock":"insect","ghostcrab":"mammal","rissos":"sea","anemonefish":"sea","bottlenose":"sea","gull":"bird","serow":"mammal","dolphin":"mammal","mikado":"bird","swinhoe":"bird","tpartridge":"bird","warbler":"bird","viper":"herp","keelback":"herp","badger":"mammal","bulbul":"bird","whiteeye":"bird","swallow":"bird","dove":"bird","drongo":"bird","bbulbul":"bird","wagtail":"bird","plover":"bird","muntjac":"mammal","redsq":"mammal","bat":"mammal","toad":"herp","treefrog":"herp","lizard":"herp","yellow":"insect","mormon":"insect","beetle":"insect","chub":"sea","bhgull":"bird","dunlin":"bird","turnstone":"bird","whiskertern":"bird","bowed_fiddler_crab":"mammal","greategret":"bird","greyheron":"bird","grebe":"bird","moorhen":"bird","waterhen":"bird","striatedheron":"bird","guenthers_frog":"herp","latouches_frog":"herp","laughingthrush":"bird","yellowtit":"bird","greentit":"bird","chestnuttit":"bird","sibia":"bird","wandering_glider":"insect","scarlet_skimmer":"insect","blackhead_seabream":"sea","taiwan_wild_boar":"mammal","barnswallow":"bird","brownshrike":"bird","treepie":"bird","minivet":"bird","flamecrest":"bird","bankor_toad":"herp","hokou_gecko":"herp","common_bluebottle":"insect","paper_kite_butterfly":"insect","fulvetta":"bird","barwing":"bird","cupwing":"bird","sandpiper":"bird","reddove":"bird","meintein_tree_frog":"herp","elegant_skink":"herp","common_mormon":"insect","milky_fiddler_crab":"mammal","taiwan_spiny_rat":"mammal"};/*SP:END player:EV_GROUP*/   // 由 species_data/species.json 產生（下面標記之間）
 function evGroup(id) { return EV_GROUP[id] || "mammal"; }
 /* 說法：{名}＝郵差名字。delay 延誤、rain 躲雨（斗篷可擋）、night 夜間（小夜燈可擋）、mishap 輕微事故、tail 順風、gift 驚喜（小花） */
 const EV_TEXT = {
@@ -758,7 +777,7 @@ function fullSweep() {
   document.addEventListener("pointercancel", () => off(true), true);   /* 開始捲動就取消 */
   window.addEventListener("blur", () => off(true));
 })();
-const BUILD = { name: "測試版", ver: "v0.71.0", date: "2026-12-04" };
+const BUILD = { name: "測試版", ver: "v0.72.0", date: "2026-12-09" };
 const BUILD_LABEL = `${BUILD.name} ${BUILD.ver}（${BUILD.date}）`;
 (function addBuildBadge() {
   const put = () => {
