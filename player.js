@@ -140,11 +140,11 @@ const pcardKinds = () => [...new Set(loadPCards().map(c => c.id))];   // 可當�
    送信、明信片、「我的」都以這份名單為準。 */
 /* 圖鑑進度（原型存在裝置上）。state：none 未發現／seen 目擊／recorded 已記錄／courier 郵差 */
 const DEX_KEY = "ep-dex";
-/*SP:BEGIN player:THRESH*/const THRESH = {"dog": 3, "cat": 3, "butterfly": 2, "heron": 3, "macaque": 4, "dolphin": Infinity, "bluemagpie": 4, "barbet": 3, "thrush": 3, "frog": 3, "eagle": 4, "bpartridge": 3, "hare": 3, "civet": 3, "mikado": Infinity, "swinhoe": Infinity, "tpartridge": Infinity, "warbler": Infinity, "viper": Infinity, "badger": Infinity, "babbler": 3, "yuhina": 3, "keelback": Infinity, "shrew": 4, "flyingsq": 5, "squirrel": 3, "egret": 3, "reefheron": 4, "nheron": 3, "kingfisher": 3, "robin": 4, "liocichla": 3, "sparrow": 3, "munia": 3, "grassfrog": 3, "firefly": 3, "peacock": 3, "ghostcrab": 4, "rissos": 4, "bottlenose": 4, "gull": 3, "serow": Infinity, "anemonefish": 3, "bulbul": 3, "whiteeye": 3, "swallow": 4, "dove": 3, "drongo": 4, "bbulbul": 3, "wagtail": 3, "plover": 4, "muntjac": 4, "redsq": 3, "bat": 4, "toad": 3, "treefrog": 3, "lizard": 3, "yellow": 2, "mormon": 3, "beetle": 3, "chub": Infinity, "bhgull": 3, "dunlin": 4, "turnstone": 4, "whiskertern": 3, "bowed_fiddler_crab": 3, "greategret": 3, "greyheron": 3, "grebe": 3, "moorhen": 3, "waterhen": 3, "striatedheron": 3, "guenthers_frog": 3, "latouches_frog": 3, "laughingthrush": 3, "yellowtit": 4, "greentit": 3, "chestnuttit": 3, "sibia": 3, "wandering_glider": 3, "scarlet_skimmer": 3, "blackhead_seabream": 3, "taiwan_wild_boar": Infinity, "barnswallow": 3, "brownshrike": 4, "treepie": 3, "minivet": 3, "flamecrest": 4, "bankor_toad": 3, "hokou_gecko": 3, "common_bluebottle": 3, "paper_kite_butterfly": 3, "fulvetta": 3, "barwing": 4, "cupwing": 4, "sandpiper": 3, "reddove": 3, "meintein_tree_frog": 3, "elegant_skink": 3, "common_mormon": 3, "milky_fiddler_crab": 3, "taiwan_spiny_rat": 3, "formosan_sika_deer": 4, "taiwan_water_buffalo": 3, "taiwan_black_goat": 3, "asian_house_shrew": 3, "taiwan_mole": 4, "great_roundleaf_bat": 4, "taiwan_field_mouse": 3, "pantropical_spotted_dolphin": 4, "spinner_dolphin": 4, "flathead_grey_mullet": 3, "jarbua_terapon": 3, "dolphinfish": 4, "flying_fish": 4, "threadfin_butterflyfish": 3, "indo_pacific_sergeant": 3, "yellowfin_seabream": 3, "silver_sillago": 3, "shuttles_mudskipper": 3, "orange_spotted_grouper": 4, "milkfish": 3, "red_seabream": 3, "giant_trevally": 4, "mangrove_red_snapper": 3, "japanese_seabass": 3, "chub_mackerel": 3, "skipjack_tuna": 4, "moorish_idol": 3, "tenpounder": 3, "yellowfin_tuna": 4, "striped_marlin": 5, "swordfish": 5, "pacific_bluefin_tuna": 5, "striped_blue_crow": 3, "great_eggfly": 3, "taiwan_parasol_dragonfly": 3, "common_bluetail": 3, "taiwan_giant_stag_beetle": 3, "seven_spot_ladybird": 3, "taiwan_bear_cicada": 3, "giant_asian_mantis": 3, "giant_golden_orb_weaver": Infinity, "soldier_crab": 3 };/*SP:END player:THRESH*/   // 海洋生物（v0.51.0，遊戲規則・暫定）  // 認養地在地生物（v0.27.0，遊戲規則・暫定）   // 第三批（v0.21.0，草稿 new_species_batch3_v0.1.md）
+/*SP:BEGIN player:THRESH*/const THRESH = {"dog": 3, "cat": 3, "butterfly": 2, "heron": 3, "macaque": 4, "dolphin": Infinity, "bluemagpie": 4, "barbet": 3, "thrush": 3, "frog": 3, "eagle": 4, "bpartridge": 3, "hare": 3, "civet": 3, "mikado": Infinity, "swinhoe": Infinity, "tpartridge": Infinity, "warbler": Infinity, "viper": Infinity, "badger": Infinity, "babbler": 3, "yuhina": 3, "keelback": Infinity, "shrew": 4, "flyingsq": 5, "squirrel": 3, "egret": 3, "reefheron": 4, "nheron": 3, "kingfisher": 3, "robin": 4, "liocichla": 3, "sparrow": 3, "munia": 3, "grassfrog": 3, "firefly": 3, "peacock": 3, "ghostcrab": 4, "rissos": 4, "bottlenose": 4, "gull": 3, "serow": Infinity, "anemonefish": 3, "bulbul": 3, "whiteeye": 3, "swallow": 4, "dove": 3, "drongo": 4, "bbulbul": 3, "wagtail": 3, "plover": 4, "muntjac": 4, "redsq": 3, "bat": 4, "toad": 3, "treefrog": 3, "lizard": 3, "yellow": 2, "mormon": 3, "beetle": 3, "chub": Infinity, "bhgull": 3, "dunlin": 4, "turnstone": 4, "whiskertern": 3, "bowed_fiddler_crab": 3, "greategret": 3, "greyheron": 3, "grebe": 3, "moorhen": 3, "waterhen": 3, "striatedheron": 3, "guenthers_frog": 3, "latouches_frog": 3, "laughingthrush": 3, "yellowtit": 4, "greentit": 3, "chestnuttit": 3, "sibia": 3, "wandering_glider": 3, "scarlet_skimmer": 3, "blackhead_seabream": 3, "taiwan_wild_boar": Infinity, "barnswallow": 3, "brownshrike": 4, "treepie": 3, "minivet": 3, "flamecrest": 4, "bankor_toad": 3, "hokou_gecko": 3, "common_bluebottle": 3, "paper_kite_butterfly": 3, "fulvetta": 3, "barwing": 4, "cupwing": 4, "sandpiper": 3, "reddove": 3, "meintein_tree_frog": 3, "elegant_skink": 3, "common_mormon": 3, "milky_fiddler_crab": 3, "taiwan_spiny_rat": 3, "formosan_sika_deer": 4, "taiwan_water_buffalo": 3, "taiwan_black_goat": 3, "asian_house_shrew": 3, "taiwan_mole": 4, "great_roundleaf_bat": 4, "taiwan_field_mouse": 3, "pantropical_spotted_dolphin": 4, "spinner_dolphin": 4, "flathead_grey_mullet": 3, "jarbua_terapon": 3, "dolphinfish": 4, "flying_fish": 4, "threadfin_butterflyfish": 3, "indo_pacific_sergeant": 3, "yellowfin_seabream": 3, "silver_sillago": 3, "shuttles_mudskipper": 3, "orange_spotted_grouper": 4, "milkfish": 3, "red_seabream": 3, "giant_trevally": 4, "mangrove_red_snapper": 3, "japanese_seabass": 3, "chub_mackerel": 3, "skipjack_tuna": 4, "moorish_idol": 3, "tenpounder": 3, "yellowfin_tuna": 4, "striped_marlin": 5, "swordfish": 5, "pacific_bluefin_tuna": 5, "striped_blue_crow": 3, "great_eggfly": 3, "taiwan_parasol_dragonfly": 3, "common_bluetail": 3, "taiwan_giant_stag_beetle": 3, "seven_spot_ladybird": 3, "taiwan_bear_cicada": 3, "giant_asian_mantis": 3, "giant_golden_orb_weaver": Infinity, "soldier_crab": 3, "fujian_large_headed_frog": 3, "olive_frog": 3, "chou_tree_frog": 3, "robust_buerger_frog": 3, "ornate_narrowmouth_frog": 3, "chinese_tree_toad": 3, "chinese_bullfrog": 3, "brauer_tree_frog": 3, "swinhoe_frog": 3, "heymons_narrowmouth_frog": 3, "stejneger_grass_lizard": 3, "indian_forest_skink": 3, "crab_eating_mongoose": 4, "hairy_footed_flying_squirrel": 4, "perny_long_nosed_squirrel": 3, "taiwan_white_bellied_rat": 3, "taiwan_vole": 4, "harvest_mouse": 3, "taiwan_little_horseshoe_bat": 3, "short_finned_pilot_whale": 4, "false_killer_whale": 4, "fraser_dolphin": 4, "greater_bandicoot_rat": 3, "eastern_bent_winged_bat": 3, "oriental_turtle_dove": 3, "black_collared_starling": 3, "ashy_drongo": 4, "grey_wagtail": 3, "yellow_bellied_prinia": 3, "plain_prinia": 3, "collared_finchbill": 3, "grey_capped_pygmy_woodpecker": 3, "vivid_niltava": 4, "eurasian_nuthatch": 4, "dusky_fulvetta": 3, "rufous_capped_babbler": 3, "spotted_nutcracker": 4, "ashy_wood_pigeon": 4, "white_bellied_green_pigeon": 4, "lesser_coucal": 3, "collared_scops_owl": Infinity, "mountain_scops_owl": Infinity, "northern_boobook": Infinity, "crested_goshawk": 4, "besra": 4, "oriental_honey_buzzard": 4, "peregrine_falcon": Infinity, "intermediate_egret": 3, "eastern_cattle_egret": 3, "ruddy_breasted_crake": 3, "eurasian_teal": 3, "northern_shoveler": 3, "kentish_plover": 3, "black_naped_tern": 4, "little_tern": 4, "bridled_tern": 4, "common_greenshank": 3, "black_naped_monarch": 3, "daurian_redstart": 3, "brown_headed_thrush": 3, "pale_thrush": 3, "rufous_faced_warbler": 3, "black_winged_stilt": 3, "pacific_golden_plover": 3, "greater_painted_snipe": 4, "yellow_bittern": 3, "cinnamon_bittern": 3, "eastern_spot_billed_duck": 3, "red_necked_stint": 3, "white_bellied_erpornis": 3, "black_throated_bushtit": 3, "coal_tit": 4, "eastern_yellow_wagtail": 3, "house_swift": 3, "great_cormorant": 3 };/*SP:END player:THRESH*/   // 海洋生物（v0.51.0，遊戲規則・暫定）  // 認養地在地生物（v0.27.0，遊戲規則・暫定）   // 第三批（v0.21.0，草稿 new_species_batch3_v0.1.md）
 /* 觀察限定：只觀察記錄、不能成為郵差（瀕危物種，以及 v0.11.0 加入的稀有、高海拔、要保持距離的生物）。
    觀察記錄成功後，解鎖特別明信片樣式。 */
-/*SP:BEGIN player:OBSERVE_ONLY*/const OBSERVE_ONLY = ["dolphin","mikado","swinhoe","tpartridge","warbler","viper","badger","keelback","serow","chub","taiwan_wild_boar","giant_golden_orb_weaver"];/*SP:END player:OBSERVE_ONLY*/
-/*SP:BEGIN player:OBS_TAG*/const OBS_TAG = {"dolphin": "瀕危", "viper": "保持距離", "badger": "保持距離", "keelback": "保持距離", "taiwan_wild_boar": "保持距離", "giant_golden_orb_weaver": "保持距離" };   // 其他：觀察限定/*SP:END player:OBS_TAG*/   // 其他：觀察限定
+/*SP:BEGIN player:OBSERVE_ONLY*/const OBSERVE_ONLY = ["dolphin","mikado","swinhoe","tpartridge","warbler","viper","badger","keelback","serow","chub","taiwan_wild_boar","giant_golden_orb_weaver","collared_scops_owl","mountain_scops_owl","northern_boobook","peregrine_falcon"];/*SP:END player:OBSERVE_ONLY*/
+/*SP:BEGIN player:OBS_TAG*/const OBS_TAG = {"dolphin": "瀕危", "viper": "保持距離", "badger": "保持距離", "keelback": "保持距離", "taiwan_wild_boar": "保持距離", "giant_golden_orb_weaver": "保持距離", "collared_scops_owl": "保持距離", "mountain_scops_owl": "保持距離", "northern_boobook": "保持距離", "peregrine_falcon": "保持距離" };   // 其他：觀察限定/*SP:END player:OBS_TAG*/   // 其他：觀察限定
 const obsTag = k => OBS_TAG[k] || "觀察限定";
 const MOUNTAIN_SAFE = "高海拔山區：注意天候與裝備、走在步道上，不要為了找牠冒險";
 /*SP:BEGIN player:OBS_SAFETY*/const OBS_SAFETY = {
@@ -159,7 +159,11 @@ const MOUNTAIN_SAFE = "高海拔山區：注意天候與裝備、走在步道上
   "serow": MOUNTAIN_SAFE,
   "chub": "在河邊安靜地看，不要下水追逐、不要用網撈",
   "taiwan_wild_boar": "野豬可能會攻擊人：請遠遠觀察，不要靠近、不要餵食；看到幼豬更要慢慢退開",
-  "giant_golden_orb_weaver": "人面蜘蛛可能會咬人（毒性未查證）：請遠遠觀察，不要碰網、不要用手抓"
+  "giant_golden_orb_weaver": "人面蜘蛛可能會咬人（毒性未查證）：請遠遠觀察，不要碰網、不要用手抓",
+  "collared_scops_owl": "夜行性保育類猛禽：遠遠欣賞就好，不要用強光直照、不要播放叫聲引誘",
+  "mountain_scops_owl": "夜行性保育類猛禽：遠遠欣賞就好，不要用強光直照、不要播放叫聲引誘",
+  "northern_boobook": "夜行性保育類猛禽：遠遠欣賞就好，不要用強光直照、不要播放叫聲引誘",
+  "peregrine_falcon": "遊隼是保育類猛禽：用望遠鏡遠遠觀察，不要靠近崖壁上的巢"
 };/*SP:END player:OBS_SAFETY*/
 /*SP:BEGIN player:DEX_DEMO*/const DEX_DEMO = {
   "dog": { state: "courier", aff: 4, notes: [] },
@@ -305,7 +309,82 @@ const MOUNTAIN_SAFE = "高海拔山區：注意天候與裝備、走在步道上
   "taiwan_bear_cicada": { state: "none", aff: 0, notes: [] },
   "giant_asian_mantis": { state: "none", aff: 0, notes: [] },
   "giant_golden_orb_weaver": { state: "none", aff: 0, notes: [] },
-  "soldier_crab": { state: "none", aff: 0, notes: [] }
+  "soldier_crab": { state: "none", aff: 0, notes: [] },
+  "fujian_large_headed_frog": { state: "none", aff: 0, notes: [] },
+  "olive_frog": { state: "none", aff: 0, notes: [] },
+  "chou_tree_frog": { state: "none", aff: 0, notes: [] },
+  "robust_buerger_frog": { state: "none", aff: 0, notes: [] },
+  "ornate_narrowmouth_frog": { state: "none", aff: 0, notes: [] },
+  "chinese_tree_toad": { state: "none", aff: 0, notes: [] },
+  "chinese_bullfrog": { state: "none", aff: 0, notes: [] },
+  "brauer_tree_frog": { state: "none", aff: 0, notes: [] },
+  "swinhoe_frog": { state: "none", aff: 0, notes: [] },
+  "heymons_narrowmouth_frog": { state: "none", aff: 0, notes: [] },
+  "stejneger_grass_lizard": { state: "none", aff: 0, notes: [] },
+  "indian_forest_skink": { state: "none", aff: 0, notes: [] },
+  "crab_eating_mongoose": { state: "none", aff: 0, notes: [] },
+  "hairy_footed_flying_squirrel": { state: "none", aff: 0, notes: [] },
+  "perny_long_nosed_squirrel": { state: "none", aff: 0, notes: [] },
+  "taiwan_white_bellied_rat": { state: "none", aff: 0, notes: [] },
+  "taiwan_vole": { state: "none", aff: 0, notes: [] },
+  "harvest_mouse": { state: "none", aff: 0, notes: [] },
+  "taiwan_little_horseshoe_bat": { state: "none", aff: 0, notes: [] },
+  "short_finned_pilot_whale": { state: "none", aff: 0, notes: [] },
+  "false_killer_whale": { state: "none", aff: 0, notes: [] },
+  "fraser_dolphin": { state: "none", aff: 0, notes: [] },
+  "greater_bandicoot_rat": { state: "none", aff: 0, notes: [] },
+  "eastern_bent_winged_bat": { state: "none", aff: 0, notes: [] },
+  "oriental_turtle_dove": { state: "none", aff: 0, notes: [] },
+  "black_collared_starling": { state: "none", aff: 0, notes: [] },
+  "ashy_drongo": { state: "none", aff: 0, notes: [] },
+  "grey_wagtail": { state: "none", aff: 0, notes: [] },
+  "yellow_bellied_prinia": { state: "none", aff: 0, notes: [] },
+  "plain_prinia": { state: "none", aff: 0, notes: [] },
+  "collared_finchbill": { state: "none", aff: 0, notes: [] },
+  "grey_capped_pygmy_woodpecker": { state: "none", aff: 0, notes: [] },
+  "vivid_niltava": { state: "none", aff: 0, notes: [] },
+  "eurasian_nuthatch": { state: "none", aff: 0, notes: [] },
+  "dusky_fulvetta": { state: "none", aff: 0, notes: [] },
+  "rufous_capped_babbler": { state: "none", aff: 0, notes: [] },
+  "spotted_nutcracker": { state: "none", aff: 0, notes: [] },
+  "ashy_wood_pigeon": { state: "none", aff: 0, notes: [] },
+  "white_bellied_green_pigeon": { state: "none", aff: 0, notes: [] },
+  "lesser_coucal": { state: "none", aff: 0, notes: [] },
+  "collared_scops_owl": { state: "none", aff: 0, notes: [] },
+  "mountain_scops_owl": { state: "none", aff: 0, notes: [] },
+  "northern_boobook": { state: "none", aff: 0, notes: [] },
+  "crested_goshawk": { state: "none", aff: 0, notes: [] },
+  "besra": { state: "none", aff: 0, notes: [] },
+  "oriental_honey_buzzard": { state: "none", aff: 0, notes: [] },
+  "peregrine_falcon": { state: "none", aff: 0, notes: [] },
+  "intermediate_egret": { state: "none", aff: 0, notes: [] },
+  "eastern_cattle_egret": { state: "none", aff: 0, notes: [] },
+  "ruddy_breasted_crake": { state: "none", aff: 0, notes: [] },
+  "eurasian_teal": { state: "none", aff: 0, notes: [] },
+  "northern_shoveler": { state: "none", aff: 0, notes: [] },
+  "kentish_plover": { state: "none", aff: 0, notes: [] },
+  "black_naped_tern": { state: "none", aff: 0, notes: [] },
+  "little_tern": { state: "none", aff: 0, notes: [] },
+  "bridled_tern": { state: "none", aff: 0, notes: [] },
+  "common_greenshank": { state: "none", aff: 0, notes: [] },
+  "black_naped_monarch": { state: "none", aff: 0, notes: [] },
+  "daurian_redstart": { state: "none", aff: 0, notes: [] },
+  "brown_headed_thrush": { state: "none", aff: 0, notes: [] },
+  "pale_thrush": { state: "none", aff: 0, notes: [] },
+  "rufous_faced_warbler": { state: "none", aff: 0, notes: [] },
+  "black_winged_stilt": { state: "none", aff: 0, notes: [] },
+  "pacific_golden_plover": { state: "none", aff: 0, notes: [] },
+  "greater_painted_snipe": { state: "none", aff: 0, notes: [] },
+  "yellow_bittern": { state: "none", aff: 0, notes: [] },
+  "cinnamon_bittern": { state: "none", aff: 0, notes: [] },
+  "eastern_spot_billed_duck": { state: "none", aff: 0, notes: [] },
+  "red_necked_stint": { state: "none", aff: 0, notes: [] },
+  "white_bellied_erpornis": { state: "none", aff: 0, notes: [] },
+  "black_throated_bushtit": { state: "none", aff: 0, notes: [] },
+  "coal_tit": { state: "none", aff: 0, notes: [] },
+  "eastern_yellow_wagtail": { state: "none", aff: 0, notes: [] },
+  "house_swift": { state: "none", aff: 0, notes: [] },
+  "great_cormorant": { state: "none", aff: 0, notes: [] }
 };/*SP:END player:DEX_DEMO*/
 function loadDex() {
   let d = null;
@@ -473,7 +552,7 @@ const EV_ITEMS = {
   cloak: { n: "防雨斗篷", ic: "🌂", p: 5, d: "擋掉「躲雨」的插曲" },
   lamp:  { n: "小夜燈",   ic: "🏮", p: 5, d: "擋掉「夜間」的插曲" }
 };
-/*SP:BEGIN player:EV_GROUP*/const EV_GROUP = {"dog":"mammal","cat":"mammal","butterfly":"insect","macaque":"mammal","heron":"bird","bluemagpie":"bird","barbet":"bird","thrush":"bird","frog":"herp","eagle":"bird","bpartridge":"bird","hare":"mammal","civet":"mammal","babbler":"bird","yuhina":"bird","shrew":"mammal","flyingsq":"mammal","squirrel":"mammal","egret":"bird","reefheron":"bird","nheron":"bird","kingfisher":"bird","robin":"bird","liocichla":"bird","sparrow":"bird","munia":"bird","grassfrog":"herp","firefly":"insect","peacock":"insect","ghostcrab":"mammal","rissos":"sea","anemonefish":"sea","bottlenose":"sea","gull":"bird","serow":"mammal","dolphin":"mammal","mikado":"bird","swinhoe":"bird","tpartridge":"bird","warbler":"bird","viper":"herp","keelback":"herp","badger":"mammal","bulbul":"bird","whiteeye":"bird","swallow":"bird","dove":"bird","drongo":"bird","bbulbul":"bird","wagtail":"bird","plover":"bird","muntjac":"mammal","redsq":"mammal","bat":"mammal","toad":"herp","treefrog":"herp","lizard":"herp","yellow":"insect","mormon":"insect","beetle":"insect","chub":"sea","bhgull":"bird","dunlin":"bird","turnstone":"bird","whiskertern":"bird","bowed_fiddler_crab":"mammal","greategret":"bird","greyheron":"bird","grebe":"bird","moorhen":"bird","waterhen":"bird","striatedheron":"bird","guenthers_frog":"herp","latouches_frog":"herp","laughingthrush":"bird","yellowtit":"bird","greentit":"bird","chestnuttit":"bird","sibia":"bird","wandering_glider":"insect","scarlet_skimmer":"insect","blackhead_seabream":"sea","taiwan_wild_boar":"mammal","barnswallow":"bird","brownshrike":"bird","treepie":"bird","minivet":"bird","flamecrest":"bird","bankor_toad":"herp","hokou_gecko":"herp","common_bluebottle":"insect","paper_kite_butterfly":"insect","fulvetta":"bird","barwing":"bird","cupwing":"bird","sandpiper":"bird","reddove":"bird","meintein_tree_frog":"herp","elegant_skink":"herp","common_mormon":"insect","milky_fiddler_crab":"mammal","taiwan_spiny_rat":"mammal","formosan_sika_deer":"mammal","taiwan_water_buffalo":"mammal","taiwan_black_goat":"mammal","asian_house_shrew":"mammal","taiwan_mole":"mammal","great_roundleaf_bat":"mammal","taiwan_field_mouse":"mammal","pantropical_spotted_dolphin":"sea","spinner_dolphin":"sea","flathead_grey_mullet":"sea","jarbua_terapon":"sea","dolphinfish":"sea","flying_fish":"sea","threadfin_butterflyfish":"sea","indo_pacific_sergeant":"sea","yellowfin_seabream":"sea","silver_sillago":"sea","shuttles_mudskipper":"sea","orange_spotted_grouper":"sea","milkfish":"sea","red_seabream":"sea","giant_trevally":"sea","mangrove_red_snapper":"sea","japanese_seabass":"sea","chub_mackerel":"sea","skipjack_tuna":"sea","moorish_idol":"sea","tenpounder":"sea","yellowfin_tuna":"sea","striped_marlin":"sea","swordfish":"sea","pacific_bluefin_tuna":"sea","striped_blue_crow":"insect","great_eggfly":"insect","taiwan_parasol_dragonfly":"insect","common_bluetail":"insect","taiwan_giant_stag_beetle":"insect","seven_spot_ladybird":"insect","taiwan_bear_cicada":"insect","giant_asian_mantis":"insect","giant_golden_orb_weaver":"insect","soldier_crab":"mammal"};/*SP:END player:EV_GROUP*/   // 由 species_data/species.json 產生（下面標記之間）
+/*SP:BEGIN player:EV_GROUP*/const EV_GROUP = {"dog":"mammal","cat":"mammal","butterfly":"insect","macaque":"mammal","heron":"bird","bluemagpie":"bird","barbet":"bird","thrush":"bird","frog":"herp","eagle":"bird","bpartridge":"bird","hare":"mammal","civet":"mammal","babbler":"bird","yuhina":"bird","shrew":"mammal","flyingsq":"mammal","squirrel":"mammal","egret":"bird","reefheron":"bird","nheron":"bird","kingfisher":"bird","robin":"bird","liocichla":"bird","sparrow":"bird","munia":"bird","grassfrog":"herp","firefly":"insect","peacock":"insect","ghostcrab":"mammal","rissos":"sea","anemonefish":"sea","bottlenose":"sea","gull":"bird","serow":"mammal","dolphin":"mammal","mikado":"bird","swinhoe":"bird","tpartridge":"bird","warbler":"bird","viper":"herp","keelback":"herp","badger":"mammal","bulbul":"bird","whiteeye":"bird","swallow":"bird","dove":"bird","drongo":"bird","bbulbul":"bird","wagtail":"bird","plover":"bird","muntjac":"mammal","redsq":"mammal","bat":"mammal","toad":"herp","treefrog":"herp","lizard":"herp","yellow":"insect","mormon":"insect","beetle":"insect","chub":"sea","bhgull":"bird","dunlin":"bird","turnstone":"bird","whiskertern":"bird","bowed_fiddler_crab":"mammal","greategret":"bird","greyheron":"bird","grebe":"bird","moorhen":"bird","waterhen":"bird","striatedheron":"bird","guenthers_frog":"herp","latouches_frog":"herp","laughingthrush":"bird","yellowtit":"bird","greentit":"bird","chestnuttit":"bird","sibia":"bird","wandering_glider":"insect","scarlet_skimmer":"insect","blackhead_seabream":"sea","taiwan_wild_boar":"mammal","barnswallow":"bird","brownshrike":"bird","treepie":"bird","minivet":"bird","flamecrest":"bird","bankor_toad":"herp","hokou_gecko":"herp","common_bluebottle":"insect","paper_kite_butterfly":"insect","fulvetta":"bird","barwing":"bird","cupwing":"bird","sandpiper":"bird","reddove":"bird","meintein_tree_frog":"herp","elegant_skink":"herp","common_mormon":"insect","milky_fiddler_crab":"mammal","taiwan_spiny_rat":"mammal","formosan_sika_deer":"mammal","taiwan_water_buffalo":"mammal","taiwan_black_goat":"mammal","asian_house_shrew":"mammal","taiwan_mole":"mammal","great_roundleaf_bat":"mammal","taiwan_field_mouse":"mammal","pantropical_spotted_dolphin":"sea","spinner_dolphin":"sea","flathead_grey_mullet":"sea","jarbua_terapon":"sea","dolphinfish":"sea","flying_fish":"sea","threadfin_butterflyfish":"sea","indo_pacific_sergeant":"sea","yellowfin_seabream":"sea","silver_sillago":"sea","shuttles_mudskipper":"sea","orange_spotted_grouper":"sea","milkfish":"sea","red_seabream":"sea","giant_trevally":"sea","mangrove_red_snapper":"sea","japanese_seabass":"sea","chub_mackerel":"sea","skipjack_tuna":"sea","moorish_idol":"sea","tenpounder":"sea","yellowfin_tuna":"sea","striped_marlin":"sea","swordfish":"sea","pacific_bluefin_tuna":"sea","striped_blue_crow":"insect","great_eggfly":"insect","taiwan_parasol_dragonfly":"insect","common_bluetail":"insect","taiwan_giant_stag_beetle":"insect","seven_spot_ladybird":"insect","taiwan_bear_cicada":"insect","giant_asian_mantis":"insect","giant_golden_orb_weaver":"insect","soldier_crab":"mammal","fujian_large_headed_frog":"herp","olive_frog":"herp","chou_tree_frog":"herp","robust_buerger_frog":"herp","ornate_narrowmouth_frog":"herp","chinese_tree_toad":"herp","chinese_bullfrog":"herp","brauer_tree_frog":"herp","swinhoe_frog":"herp","heymons_narrowmouth_frog":"herp","stejneger_grass_lizard":"herp","indian_forest_skink":"herp","crab_eating_mongoose":"mammal","hairy_footed_flying_squirrel":"mammal","perny_long_nosed_squirrel":"mammal","taiwan_white_bellied_rat":"mammal","taiwan_vole":"mammal","harvest_mouse":"mammal","taiwan_little_horseshoe_bat":"mammal","short_finned_pilot_whale":"sea","false_killer_whale":"sea","fraser_dolphin":"sea","greater_bandicoot_rat":"mammal","eastern_bent_winged_bat":"mammal","oriental_turtle_dove":"bird","black_collared_starling":"bird","ashy_drongo":"bird","grey_wagtail":"bird","yellow_bellied_prinia":"bird","plain_prinia":"bird","collared_finchbill":"bird","grey_capped_pygmy_woodpecker":"bird","vivid_niltava":"bird","eurasian_nuthatch":"bird","dusky_fulvetta":"bird","rufous_capped_babbler":"bird","spotted_nutcracker":"bird","ashy_wood_pigeon":"bird","white_bellied_green_pigeon":"bird","lesser_coucal":"bird","collared_scops_owl":"bird","mountain_scops_owl":"bird","northern_boobook":"bird","crested_goshawk":"bird","besra":"bird","oriental_honey_buzzard":"bird","peregrine_falcon":"bird","intermediate_egret":"bird","eastern_cattle_egret":"bird","ruddy_breasted_crake":"bird","eurasian_teal":"bird","northern_shoveler":"bird","kentish_plover":"bird","black_naped_tern":"bird","little_tern":"bird","bridled_tern":"bird","common_greenshank":"bird","black_naped_monarch":"bird","daurian_redstart":"bird","brown_headed_thrush":"bird","pale_thrush":"bird","rufous_faced_warbler":"bird","black_winged_stilt":"bird","pacific_golden_plover":"bird","greater_painted_snipe":"bird","yellow_bittern":"bird","cinnamon_bittern":"bird","eastern_spot_billed_duck":"bird","red_necked_stint":"bird","white_bellied_erpornis":"bird","black_throated_bushtit":"bird","coal_tit":"bird","eastern_yellow_wagtail":"bird","house_swift":"bird","great_cormorant":"bird"};/*SP:END player:EV_GROUP*/   // 由 species_data/species.json 產生（下面標記之間）
 function evGroup(id) { return EV_GROUP[id] || "mammal"; }
 /* 說法：{名}＝郵差名字。delay 延誤、rain 躲雨（斗篷可擋）、night 夜間（小夜燈可擋）、mishap 輕微事故、tail 順風、gift 驚喜（小花） */
 const EV_TEXT = {
@@ -820,7 +899,7 @@ function fullSweep() {
   document.addEventListener("pointercancel", () => off(true), true);   /* 開始捲動就取消 */
   window.addEventListener("blur", () => off(true));
 })();
-const BUILD = { name: "測試版", ver: "v0.74.0", date: "2026-12-18" };
+const BUILD = { name: "測試版", ver: "v0.77.0", date: "2026-12-22" };
 const BUILD_LABEL = `${BUILD.name} ${BUILD.ver}（${BUILD.date}）`;
 (function addBuildBadge() {
   const put = () => {
